@@ -15,6 +15,7 @@ const NAV_ITEMS = [
       { label: 'DNN for Lymphoma', to: '/projects/dnn-lymphoma' },
       { label: 'Betty', to: '/projects/betty' },
       { label: 'Videos', to: '/projects/videos' },
+      { label: 'RL Trading Agent', to: '/projects/rl-trading-agent' },
     ],
   },
 ]
