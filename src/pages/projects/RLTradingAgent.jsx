@@ -109,13 +109,6 @@ function RLTradingAgent() {
               saw more information (RSI as well as MACD), so a natural next step is to give
               Q-learning the same indicators.
             </p>
-
-            <h2 className={`display ${styles.h2}`}>My role</h2>
-            <p className={styles.paragraph}>
-              I helped formulate the problem and choose the algorithms, and I wrote the
-              literature review, the results discussion, and the conclusion. Matthew implemented
-              the Q-learning agent, and Simon implemented the POMCP agent.
-            </p>
           </article>
         </div>
       </section>
