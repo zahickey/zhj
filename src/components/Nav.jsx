@@ -16,6 +16,7 @@ const NAV_ITEMS = [
       { label: 'Betty', to: '/projects/betty' },
       { label: 'Videos', to: '/projects/videos' },
       { label: 'RL Trading Agent', to: '/projects/rl-trading-agent' },
+      { label: 'MedHELM en Español', to: '/projects/medhelm-es' },
     ],
   },
 ]
