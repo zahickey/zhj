@@ -24,6 +24,7 @@ function App() {
         <Route path="/about/zoe" element={<Zoe />} />
         <Route path="/about/cv" element={<CV />} />
         <Route path="/projects/senior-thesis" element={<SeniorThesis />} />
+        {/* Archived: hidden from the nav, still reachable by direct link */}
         <Route path="/projects/dnn-lymphoma" element={<DnnLymphoma />} />
         <Route path="/projects/betty" element={<Betty />} />
         <Route path="/projects/videos" element={<Videos />} />
